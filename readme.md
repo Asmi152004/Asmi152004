@@ -6,7 +6,7 @@
 ---
 
 ## 🛠 Technical Skills  
-- *Languages & Frameworks:* C++, HTML5, CSS3, JavaScript, ReactJS, SQL, Cloud Computing  
+- *Languages & Frameworks:* C++, HTML5, CSS3, JavaScript, ReactJS, SQL 
 - *Tools & Platforms:* Git, GitHub, Visual Studio Code  
 
 ---
